@@ -29,6 +29,7 @@ A civil legal services program
 * Individual representation
 
 **Service**
+
 Name:
 * Housing Court Lawyer for the Day - Private
 * Housing Court Lawyer for the Day - Public
