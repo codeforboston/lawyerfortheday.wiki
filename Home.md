@@ -1,12 +1,67 @@
 The goal is to create an online repository of Massachusetts Courts "Lawyer for the Day" programs, and allow easy sharing of that information between organizations.
 
-Example data:
-https://www.masslegalservices.org/content/vlp-boston-housing-court-lawyer-day
+## Resources
 
+Sample data:
+https://www.masslegalservices.org/content/vlp-boston-housing-court-lawyer-day
 
 Open Referral API:
 https://openreferral.org/
 
+Human Services Data API specification:
+https://openreferral.org/version-1-1-of-the-human-services-data-api-specification-technical-post/
+
 API Implementations:
 https://github.com/codeforamerica/ohana-api
 https://github.com/benetech/LegalServicesFlorida
+
+## Project Specifications
+Required UI fields for data entry, with an example:
+
+**Organization**
+Volunteer Lawyer Project
+
+**Description**
+A civil legal services program
+
+**Program**
+* Lawyer for the Day
+* Individual representation
+
+**Service**
+Name:
+* Housing Court Lawyer for the Day - Private
+* Housing Court Lawyer for the Day - Public
+* Probate Court Laywer for the Day - e
+
+Alt Name:
+* Housing Court Lawyer for the Day
+* Housing Court Lawyer for the Day
+* Probate Court Laywer for the Day
+
+Description:
+* Volunteer lawyers help fill out forms and do limited representation
+* <clone>
+* <clone>
+
+Eligibility:
+
+Financial -
+* 200% federal poverty level
+* <clone>
+* <clone>
+
+Geographical:
+* Boston
+* Boston
+* Cambridge
+
+Age:
+* Any
+* Any
+* Any
+
+Other: Homeless, Veterans, etc.
+
+
+
