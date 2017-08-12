@@ -41,15 +41,15 @@ Alt Name:
 
 Description:
 * Volunteer lawyers help fill out forms and do limited representation
-* <clone>
-* <clone>
+* _clone_
+* _clone_
 
 Eligibility:
 
 Financial -
 * 200% federal poverty level
-* <clone>
-* <clone>
+* _clone_
+* _clone_
 
 Geographical:
 * Boston
