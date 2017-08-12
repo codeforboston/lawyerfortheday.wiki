@@ -1,5 +1,7 @@
 The goal is to create an online repository of Massachusetts Courts "Lawyer for the Day" programs, and allow easy sharing of that information between organizations.
 
+The first pass of this project will focus on making available Lawyer for the Day information, but in the future can be extended to other legal resources.
+
 ## Resources
 
 Sample data:
