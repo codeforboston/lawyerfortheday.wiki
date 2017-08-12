@@ -52,17 +52,18 @@ Financial -
 * _clone_
 * _clone_
 
-Geographical:
+Geographical -
 * Boston
 * Boston
 * Cambridge
 
-Age:
+Age -
 * Any
 * Any
 * Any
 
-Other: Homeless, Veterans, etc.
+Other - 
+Homeless, Veterans, etc.
 
 
 
