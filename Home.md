@@ -14,9 +14,9 @@ Human Services Data API specification:
 https://openreferral.org/version-1-1-of-the-human-services-data-api-specification-technical-post/
 
 API Implementations:
-https://github.com/adopta-agency/open-referral-api (implementation of HSDS v1.1, to be used for this project)
-https://github.com/codeforamerica/ohana-api (implementation of an older version of the API)
-https://github.com/benetech/LegalServicesFlorida
+* https://github.com/adopta-agency/open-referral-api (implementation of HSDS v1.1, to be used for this project)
+* https://github.com/codeforamerica/ohana-api (implementation of an older version of the API)
+* https://github.com/benetech/LegalServicesFlorida
 
 ## Project Specifications
 Required UI fields for data entry, with an example:
