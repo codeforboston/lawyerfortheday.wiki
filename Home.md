@@ -71,7 +71,7 @@ Homeless, Veterans, etc.
 
 **Follow up features for them**
 * Ability to add metadata/tags/new fields to service information.
-** Volunteer capacity:  Insufficient/ Sufficient/ Excess/ Available to Assist
+* * Volunteer capacity:  Insufficient/ Sufficient/ Excess/ Available to Assist
 ** Training:  Provided, Required
 ** Appointment required 
 * Logging changes: does the schema support date created, date updated, editor fields
