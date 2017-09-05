@@ -14,7 +14,7 @@ Human Services Data API specification:
 https://openreferral.org/version-1-1-of-the-human-services-data-api-specification-technical-post/
 
 API Implementations:
-* https://github.com/adopta-agency/open-referral-api (implementation of HSDS v1.1, to be used for this project)
+* https://github.com/adopta-agency/open-referral-api (implementation of HSDS v1.1, to be used for this project): The API prototype you reference is a full application. It is a Amazon Aurora (MySQL compliant) database, with the API running on AWS EC2 Linux instance running Apache, coded in PHP 5.3. The prototype is currently going through an overhaul in support of version 1.2. Once done, thee will be a live version, as well as a sandbox version. The code for the entire API will be available on Github for forking and download, 
 * https://github.com/codeforamerica/ohana-api (implementation of an older version of the API)
 * https://github.com/benetech/LegalServicesFlorida
 
@@ -71,6 +71,9 @@ Homeless, Veterans, etc.
 
 **Follow up features for them**
 * Ability to add metadata/tags/new fields to service information.
+** Volunteer capacity:  Insufficient/ Sufficient/ Excess/ Available to Assist
+** Training:  Provided, Required
+** Appointment required 
 * Logging changes: does the schema support date created, date updated, editor fields
 * Notifications of changes
 
