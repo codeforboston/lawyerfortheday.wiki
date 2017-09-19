@@ -78,6 +78,10 @@ Homeless, Veterans, etc.
   * Appointment required 
 * Logging changes: does the schema support date created, date updated, editor fields
 * Notifications of changes
+* Updated By field
+* Make Court a dropdown
+* Copy button to replicate a service
+
 
 
 
