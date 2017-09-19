@@ -79,8 +79,9 @@ Homeless, Veterans, etc.
 * Logging changes: does the schema support date created, date updated, editor fields
 * Notifications of changes
 * Updated By field
-* Make Court a dropdown
+* Make Court a dropdown or autolookup field. Look at mass.gov for court list.
 * Copy button to replicate a service
+
 
 
 
