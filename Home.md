@@ -84,6 +84,8 @@ Homeless, Veterans, etc.
 * Have a Services provided field with this picklist: Legal advice and/or information; Help with court forms and documents; May file limited appearance courtroom representation; Referrals to other service organizations; Help identifying legal issues; Limited representation in mediation
 * Change Organization to Coordinating Organization
 * Change Financial eligibility to Eligibility, have a picklist with multiple choice, then a field that is a text box for other.  List: Services for tenants only; Services for landlords only; Serves both landlords and tenants; Services for debtors only; Must qualify as low-income; No income requirements
+* Misc text input box
+
 
 
 
