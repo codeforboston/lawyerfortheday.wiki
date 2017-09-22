@@ -71,7 +71,7 @@ Other -
 
 Homeless, Veterans, etc.
 
-**Follow up features for them**
+**To-do list**
 * Ability to add metadata/tags/new fields to service information.
   * Volunteer capacity:  Insufficient/ Sufficient/ Excess/ Available to Assist
   * Training:  Provided, Required
