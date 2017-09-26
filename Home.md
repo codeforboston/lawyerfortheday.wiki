@@ -83,7 +83,10 @@ Homeless, Veterans, etc.
 * Logging changes. Updated By field: Email of user entering data
 * Misc text input box
 * Copy button to replicate a service
-* Notifications of changes: send email to a list of administrators when updates are made
+* Notifications of changes: send email to a list of administrators when updates are made 
+* Flag that indicates that record was reviewed and is current
+
+
 
 
 
