@@ -2,6 +2,24 @@ The goal is to create an online repository of Massachusetts Courts "Lawyer for t
 
 The first pass of this project will focus on making available Lawyer for the Day information, but in the future can be extended to other legal resources.
 
+## To-do list
+* Make Court a dropdown or autolookup field. Look at mass.gov for court list.
+* Change Financial eligibility to Eligibility, have a picklist with multiple choice, then a field that is a text box for other.  List: Services for tenants only; Services for landlords only; Serves both landlords and tenants; Services for debtors only; Must qualify as low-income; No income requirements
+* Misc text input box
+* Copy button to replicate a service
+* Notifications of changes: send email to a list of administrators when updates are made 
+* Flag that indicates that record was reviewed and is current
+* It would be great to have the option to add additional coordinating organizations (the way there is an option to add additional contact numbers). 
+* The date field needs to be able to accommodate dates that don't happen every week, e.g., first monday of the month, or specific dates during the year
+* For the income eligibility field, probably ahve the options: must qualify as low-income/ no financial eligibility requirements. Need a text field called: other eligibility requirements
+* Ability to add metadata/tags/new fields to service information.
+  * Volunteer capacity:  Insufficient/ Sufficient/ Excess/ Available to Assist (DONE)
+  * Training:  Provided, Required
+  * Appointment required (DONE)
+* Have a Services provided field with this picklist: Legal advice and/or information; Help with court forms and documents; May file limited appearance courtroom representation; Referrals to other service organizations; Help identifying legal issues; Limited representation in mediation (DONE)
+* Change Organization to Coordinating Organization (DONE)
+* Logging changes. Updated By field: Email of user entering data (DONE)
+
 ## Resources
 
 Sample data:
@@ -69,28 +87,10 @@ Age -
 
 Other - 
 
-Homeless, Veterans, etc.
-
-**To-do list**
-* Ability to add metadata/tags/new fields to service information.
-  * Volunteer capacity:  Insufficient/ Sufficient/ Excess/ Available to Assist
-  * Training:  Provided, Required
-  * Appointment required 
-* Make Court a dropdown or autolookup field. Look at mass.gov for court list.
-* Have a Services provided field with this picklist: Legal advice and/or information; Help with court forms and documents; May file limited appearance courtroom representation; Referrals to other service organizations; Help identifying legal issues; Limited representation in mediation
-* Change Organization to Coordinating Organization
-* Change Financial eligibility to Eligibility, have a picklist with multiple choice, then a field that is a text box for other.  List: Services for tenants only; Services for landlords only; Serves both landlords and tenants; Services for debtors only; Must qualify as low-income; No income requirements
-* Logging changes. Updated By field: Email of user entering data
-* Misc text input box
-* Copy button to replicate a service
-* Notifications of changes: send email to a list of administrators when updates are made 
-* Flag that indicates that record was reviewed and is current
+Homeless,
 
 
+***
 
-
-
-
-
-
+*** Veterans, etc.
 
