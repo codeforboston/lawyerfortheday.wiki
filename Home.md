@@ -4,13 +4,13 @@ The first pass of this project will focus on making available Lawyer for the Day
 
 ## To-do list
 * Add a "date reviewed" field.  Have this field update when the "review" button below is clicked
+* Flag on the read only view that indicates that record was reviewed and is current
 * Make Court a dropdown or autolookup field. Look at mass.gov for court list.
 * Financial eligibility field:  picklist must qualify as low-income/ no financial eligibility requirements.
 * Other eligibility have a picklist with multiple choice, then a field that is a text box for other.  List: Services for tenants only; Services for landlords only; Serves both landlords and tenants; Services for debtors only; 
 * Copy button to replicate a service
 * Training field:  Provided, Required
 * Notifications of changes: send email to a list of administrators when updates are made 
-* Flag on the read only view that indicates that record was reviewed and is current
 * Option to  add additional coordinating organizations (the way there is an option to add additional contact numbers). 
 * The date field needs to be able to accommodate dates that don't happen every week, e.g., first monday of the month, or specific dates during the year
 * Ability to add metadata/tags/new fields to service information.
