@@ -17,7 +17,7 @@ The first pass of this project will focus on making available Lawyer for the Day
 * Volunteer capacity:  Insufficient/ Sufficient/ Excess/ Available to Assist (DONE)
 *Instead of contact numbers, and email, for purposes of information that clients need, have a field called "Additional contact info for the public -- text box  Add instructions -- this field can be used to give the public additional information about how to contact the program (e.g. phone, email) or apply for  help)  Delete current "application process field".
 * need to group fields
-*need to add field to indicate who updated the record, and their email -- but make it clear that this will not be published
+*need to add field to indicate who updated the record, and their email, but make it clear that this will not be published
 * Appointment required (DONE)
 * Have a Services provided field with this picklist: Legal advice and/or information; Help with court forms and documents; May file limited appearance courtroom representation; Referrals to other service organizations; Help identifying legal issues; Limited representation in mediation (DONE)
 * Change Organization to Coordinating Organization (DONE)
