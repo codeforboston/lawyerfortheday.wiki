@@ -14,11 +14,11 @@ The first pass of this project will focus on making available Lawyer for the Day
 * Option to  add additional coordinating organizations (the way there is an option to add additional contact numbers). 
 * The date field needs to be able to accommodate dates that don't happen every week, e.g., first monday of the month, or specific dates during the year
 * Ability to add metadata/tags/new fields to service information.
-  * Volunteer capacity:  Insufficient/ Sufficient/ Excess/ Available to Assist (DONE)
-  *Instead of contact numbers, and email, for purposes of information that clients need, have a field called "Additional contact info for the public -- text box  Add instructions -- this field can be used to give the public additional information about how to contact the program (e.g. phone, email) or apply for  help)  Delete current "application process field".
+* Volunteer capacity:  Insufficient/ Sufficient/ Excess/ Available to Assist (DONE)
+*Instead of contact numbers, and email, for purposes of information that clients need, have a field called "Additional contact info for the public -- text box  Add instructions -- this field can be used to give the public additional information about how to contact the program (e.g. phone, email) or apply for  help)  Delete current "application process field".
 * need to group fields
 *need to add field to indicate who updated the record, and their email -- but make it clear that this will not be published
-  * Appointment required (DONE)
+* Appointment required (DONE)
 * Have a Services provided field with this picklist: Legal advice and/or information; Help with court forms and documents; May file limited appearance courtroom representation; Referrals to other service organizations; Help identifying legal issues; Limited representation in mediation (DONE)
 * Change Organization to Coordinating Organization (DONE)
 * Logging changes. Updated By field: Email of user entering data (DONE)
