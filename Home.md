@@ -3,6 +3,8 @@ The goal is to create an online repository of Massachusetts Courts "Lawyer for t
 The first pass of this project will focus on making available Lawyer for the Day information, but in the future can be extended to other legal resources.
 
 ## To-do list
+View the most current to-do list on our Trello Board: https://trello.com/b/CoCoODUu/massachusetts-lawyer-for-the-day-programs
+
 * Add a "date reviewed" field.  Have this field update when the "review" button below is clicked. Review button will available on program edit or view pages. "date reviewed" also gets updated any time the program is updated.
 * Flag on the read only view that indicates that record was reviewed and is current
 * Make Court a dropdown or autolookup field. Look at mass.gov for court list.
